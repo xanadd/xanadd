@@ -1,30 +1,25 @@
 # Alex Addington
 
-Senior Software Engineer at **TPC (Technology Pathfinders Consulting)** and the founder/lead of **Softmarc LLC**.
+Senior Software Engineer at **TPC (Technology Pathfinders Consulting)** and **Founder & CEO of Softmarc LLC**.
 
-I build practical software for businesses: SaaS platforms, customer portals, workflow automation, dashboards, integrations, internal tools, and web apps that help teams move faster with less manual work.
-
-## What I'm Building
-
-**Softmarc LLC** is my small-business SaaS and web solutions company. Softmarc helps businesses launch credible websites, preview and purchase ready-to-customize templates, manage subscriptions and billing, and add the operational tools behind the site: customer portals, order panels, admin dashboards, automations, AI-assisted workflows, payments, bookings, lead capture, and system integrations.
-
-The goal is simple: give small businesses software that looks sharp, works on day one, and can grow into the way they actually operate.
+I build and deliver the infrastructure behind enterprise AI: private cloud platforms, Kubernetes environments, and the systems that bring AI into everyday business operations. My focus is on sound architecture, reliable implementation, and making sure teams can operate what gets delivered.
 
 ## What I Do
 
-- Design and ship production SaaS products
-- Build customer-facing web apps and business portals
-- Automate repetitive workflows and handoffs
-- Connect payments, forms, CRMs, calendars, notifications, and internal systems
-- Turn business ideas into clean, maintainable software
+- Design and deliver enterprise AI infrastructure
+- Build private cloud and Kubernetes platforms
+- Integrate AI capabilities with existing enterprise systems and workflows
+- Automate infrastructure deployment and operations
+- Guide technical delivery with clear requirements, validation, and documentation
 
 ## Background
 
 - Senior Software Engineer at **Technology Pathfinders Consulting**
-- Founder and owner of **Softmarc LLC**
+- Founder & CEO of **Softmarc LLC**
 - B.S. in Computer Science from the **University of Georgia**
 
 ## Links
 
 - Softmarc: [softmarc.com](https://softmarc.com)
+- Softmarc Professional Services: [sps.softmarc.com](https://sps.softmarc.com)
 - GitHub: [@xanadd](https://github.com/xanadd)
