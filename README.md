@@ -21,5 +21,4 @@ I build and deliver the infrastructure behind enterprise AI: private cloud platf
 ## Links
 
 - Softmarc: [softmarc.com](https://softmarc.com)
-- Softmarc Professional Services: [sps.softmarc.com](https://sps.softmarc.com)
 - GitHub: [@xanadd](https://github.com/xanadd)
